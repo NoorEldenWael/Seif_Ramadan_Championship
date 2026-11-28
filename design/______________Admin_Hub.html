@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوري الحي الرمضاني — لوحة المنظم</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="da77826cdbce8a3d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4EDEA3',
+        'on-primary': '#003824',
+        'primary-container': '#10B981',
+        'on-primary-container': '#002113',
+        'secondary': '#FFB95F',
+        'on-secondary': '#472A00',
+        'secondary-container': '#EE9800',
+        'on-secondary-container': '#2A1700',
+        'tertiary': '#FFB3AF',
+        'on-tertiary': '#650911',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0E1418',
+        'on-background': '#DDE3E9',
+        'surface': '#0E1418',
+        'surface-container-lowest': '#090F13',
+        'surface-container-low': '#161C20',
+        'surface-container': '#1A2025',
+        'surface-container-high': '#252B2F',
+        'surface-container-highest': '#2F363A',
+        'on-surface': '#DDE3E9',
+        'on-surface-variant': '#BBCABF',
+        'outline': '#86948A',
+        'outline-variant': '#3C4A42',
+        'inverse-surface': '#DDE3E9',
+        'inverse-on-surface': '#2B3136',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Readex Pro"', 'sans-serif'],
+        'headline': ['"Readex Pro"', 'sans-serif'],
+        'title': ['"Readex Pro"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@600;700&amp;family=Tajawal:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md md:max-w-4xl mx-auto bg-surface flex flex-col pb-12">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-page-margin py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <a href="../home/Home.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="العودة للتطبيق" class="w-11 h-11 rounded bg-surface-container text-on-surface border border-outline-variant inline-flex items-center justify-center transition-colors duration-state-change hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight" data-ar="لوحة المنظم" data-en="Admin Hub">لوحة المنظم</h1>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-primary" data-ar="أهلاً أبو فهد · إدارة البطولة" data-en="Welcome Abu Fahad · Tournament Admin">أهلاً أبو فهد · إدارة البطولة</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="lang-toggle" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="min-h-[44px] px-3.5 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label inline-flex items-center justify-center gap-1.5 transition-colors duration-state-change hover:bg-surface-container-highest" aria-label="تبديل اللغة">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">translate</span>
+          <span id="lang-label" data-design-text-token="label-lg" class="text-label-lg">EN</span>
+        </button>
+        <a href="../admin-login/AdminLogin.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="تسجيل الخروج" class="w-11 h-11 rounded bg-surface-container text-on-surface-variant border border-outline-variant inline-flex items-center justify-center transition-colors duration-state-change hover:bg-surface-container-high hover:text-error">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- Action Cards Grid (Mobile 2 cols, Laptop 3/5 cols) -->
+      <section class="flex flex-col gap-3">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="إضافة وتحديث البيانات" data-en="Quick Actions">إضافة وتحديث البيانات</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+          <!-- Add Team -->
+          <a href="../admin-add-team/AdminAddTeam.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container border border-outline-variant p-4 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="w-12 h-12 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">group_add</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="إضافة فريق" data-en="Add Team">إضافة فريق</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-primary tabular-nums" data-ar="8 فرق حالياً" data-en="8 Teams">8 فرق حالياً</span>
+            </div>
+          </a>
+
+          <!-- Add Match -->
+          <div role="button" tabindex="0" data-open-modal="modal-match" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="cursor-pointer rounded-md bg-surface-container border border-outline-variant p-4 flex flex-col justify-between gap-4 hover:bg-surface-container-high">
+            <div class="w-12 h-12 rounded bg-surface-container-high text-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">event_available</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="إضافة مباراة" data-en="Add Match">إضافة مباراة</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums" data-ar="14 مباراة" data-en="14 Matches">14 مباراة</span>
+            </div>
+          </div>
+
+          <!-- Enter Result -->
+          <a href="../admin-enter-result/AdminEnterResult.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-surface-container border border-outline-variant p-4 flex flex-col justify-between gap-4 hover:bg-surface-container-high">
+            <div class="w-12 h-12 rounded bg-secondary text-on-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">scoreboard</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="إدخال نتيجة" data-en="Enter Result">إدخال نتيجة</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-secondary tabular-nums" data-ar="2 بانتظار النتيجة" data-en="2 Pending">2 بانتظار النتيجة</span>
+            </div>
+          </a>
+
+          <!-- Add Sponsor -->
+          <div role="button" tabindex="0" data-open-modal="modal-sponsor" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="cursor-pointer rounded-md bg-surface-container border border-outline-variant p-4 flex flex-col justify-between gap-4 hover:bg-surface-container-high">
+            <div class="w-12 h-12 rounded bg-surface-container-high text-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">storefront</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="إضافة راعٍ" data-en="Add Sponsor">إضافة راعٍ</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums" data-ar="4 رعاة" data-en="4 Sponsors">4 رعاة</span>
+            </div>
+          </div>
+
+          <!-- Announce Awards -->
+          <div role="button" tabindex="0" data-open-modal="modal-awards" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="cursor-pointer rounded-md bg-surface-container border border-outline-variant p-4 flex flex-col justify-between gap-4 hover:bg-surface-container-high">
+            <div class="w-12 h-12 rounded bg-surface-container-high text-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">emoji_events</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="إعلان الجوائز" data-en="Announce Awards">إعلان الجوائز</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant tabular-nums" data-ar="3 جوائز" data-en="3 Awards">3 جوائز</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Changes List -->
+      <section class="flex flex-col gap-3">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="آخر التعديلات" data-en="Recent Changes">آخر التعديلات</h2>
+
+        <div id="recent-list" class="rounded-md bg-surface-container border border-outline-variant divide-y divide-outline-variant">
+          <div class="p-4 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface" data-ar="تم حفظ النتيجة: النور 2–1 الفرسان" data-en="Result saved: Al-Noor 2–1 Al-Fursan">تم حفظ النتيجة: النور 2–1 الفرسان</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant" data-ar="منذ ساعة · تم إرسال التنبيه" data-en="1h ago · Fans notified">منذ ساعة · تم إرسال التنبيه</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <a href="../admin-enter-result/AdminEnterResult.html" aria-label="تعديل" class="w-11 h-11 rounded bg-surface-container-high text-primary inline-flex items-center justify-center hover:bg-surface-container-highest">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+              </a>
+              <button type="button" onclick="this.closest(&#39;.p-4&#39;).remove()" aria-label="حذف" class="w-11 h-11 rounded bg-surface-container-high text-error inline-flex items-center justify-center hover:bg-error-container hover:text-on-error-container">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="p-4 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface" data-ar="تمت إضافة فريق النور (10 لاعبين)" data-en="Added team Al-Noor (10 players)">تمت إضافة فريق النور (10 لاعبين)</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant" data-ar="أمس · المجموعة أ" data-en="Yesterday · Group A">أمس · المجموعة أ</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <a href="../admin-add-team/AdminAddTeam.html" aria-label="تعديل" class="w-11 h-11 rounded bg-surface-container-high text-primary inline-flex items-center justify-center hover:bg-surface-container-highest">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+              </a>
+              <button type="button" onclick="this.closest(&#39;.p-4&#39;).remove()" aria-label="حذف" class="w-11 h-11 rounded bg-surface-container-high text-error inline-flex items-center justify-center hover:bg-error-container hover:text-on-error-container">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="p-4 flex items-center justify-between gap-3">
+            <div class="flex flex-col gap-0.5">
+              <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface" data-ar="تمت إضافة راعي: مخبز الأصالة" data-en="Added sponsor: Al-Asalah Bakery">تمت إضافة راعي: مخبز الأصالة</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant" data-ar="منذ يومين · الترتيب 1" data-en="2d ago · Order 1">منذ يومين · الترتيب 1</span>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-open-modal="modal-sponsor" aria-label="تعديل" class="w-11 h-11 rounded bg-surface-container-high text-primary inline-flex items-center justify-center hover:bg-surface-container-highest">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">edit</span>
+              </button>
+              <button type="button" onclick="this.closest(&#39;.p-4&#39;).remove()" aria-label="حذف" class="w-11 h-11 rounded bg-surface-container-high text-error inline-flex items-center justify-center hover:bg-error-container hover:text-on-error-container">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Quick Modal: Add Match -->
+    <div id="modal-match" class="fixed inset-0 z-50 bg-surface-container-lowest/90 hidden items-center justify-center p-4">
+      <div class="w-full max-w-md rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface" data-ar="إضافة مباراة جديدة" data-en="Add New Match">إضافة مباراة جديدة</h3>
+          <button type="button" data-close-modal class="w-10 h-10 rounded bg-surface-container-high text-on-surface inline-flex items-center justify-center"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <div class="flex flex-col gap-3">
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>النور</option><option>الفرسان</option><option>الصقور</option><option>الوفاق</option></select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>الصقور</option><option>الوفاق</option><option>النجوم</option><option>الأمل</option></select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>المجموعة أ / Group A</option><option>المجموعة ب / Group B</option><option>ربع النهائي / Quarterfinal</option><option>نصف النهائي / Semifinal</option><option>النهائي / Final</option></select>
+          <div class="grid grid-cols-2 gap-2">
+            <input type="text" value="17 رمضان" class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface">
+            <input type="text" value="10:00 م" class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface">
+          </div>
+          <button type="button" data-close-modal class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="حفظ المباراة" data-en="Save Match">حفظ المباراة</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Modal: Add Sponsor -->
+    <div id="modal-sponsor" class="fixed inset-0 z-50 bg-surface-container-lowest/90 hidden items-center justify-center p-4">
+      <div class="w-full max-w-md rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface" data-ar="إضافة راعٍ" data-en="Add Sponsor">إضافة راعٍ</h3>
+          <button type="button" data-close-modal class="w-10 h-10 rounded bg-surface-container-high text-on-surface inline-flex items-center justify-center"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <div class="flex flex-col gap-3">
+          <input type="text" placeholder="اسم الراعي / Sponsor Name" class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface">
+          <label class="min-h-[64px] rounded border border-dashed border-outline-variant bg-surface-container-low flex items-center justify-center gap-2 cursor-pointer text-primary">
+            <span class="material-symbols-outlined">upload_file</span>
+            <span class="font-label text-label-lg" data-ar="رفع شعار الراعي" data-en="Upload Sponsor Logo">رفع شعار الراعي</span>
+            <input type="file" accept="image/*" class="hidden">
+          </label>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>الترتيب: 1</option><option>الترتيب: 2</option><option>الترتيب: 3</option><option>الترتيب: 4</option></select>
+          <button type="button" data-close-modal class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="حفظ الراعي" data-en="Save Sponsor">حفظ الراعي</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Modal: Announce Awards -->
+    <div id="modal-awards" class="fixed inset-0 z-50 bg-surface-container-lowest/90 hidden items-center justify-center p-4">
+      <div class="w-full max-w-md rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface" data-ar="إعلان جوائز البطولة" data-en="Announce Awards">إعلان جوائز البطولة</h3>
+          <button type="button" data-close-modal class="w-10 h-10 rounded bg-surface-container-high text-on-surface inline-flex items-center justify-center"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <div class="flex flex-col gap-3">
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>البطل: النور</option><option>البطل: النجوم</option><option>البطل: الصقور</option></select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>الهداف: عبدالله السالم (6)</option><option>الهداف: عمر الغامدي (5)</option></select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-3 text-body-md text-on-surface"><option>أفضل حارس: فهد الحربي</option><option>أفضل حارس: سلطان الزهراني</option></select>
+          <button type="button" data-close-modal class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="اعتماد الجوائز" data-en="Publish Awards">اعتماد الجوائز</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const langToggle = document.getElementById('lang-toggle');
+      const langLabel = document.getElementById('lang-label');
+      let currentLang = 'ar';
+      langToggle.addEventListener('click', function () {
+        currentLang = currentLang === 'ar' ? 'en' : 'ar';
+        document.documentElement.lang = currentLang;
+        document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+        langLabel.textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+        document.querySelectorAll('[data-ar][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+
+      document.querySelectorAll('[data-open-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const modal = document.getElementById(btn.getAttribute('data-open-modal'));
+          if (modal) {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+          }
+        });
+      });
+      document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const modal = btn.closest('.fixed');
+          if (modal) {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

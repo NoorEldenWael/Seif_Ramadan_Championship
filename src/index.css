@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4EDEA3;
+  --color-on-primary: #003824;
+  --color-primary-container: #10B981;
+  --color-on-primary-container: #002113;
+  --color-secondary: #FFB95F;
+  --color-on-secondary: #472A00;
+  --color-secondary-container: #EE9800;
+  --color-on-secondary-container: #2A1700;
+  --color-tertiary: #FFB3AF;
+  --color-on-tertiary: #650911;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-error-container: #93000A;
+  --color-on-error-container: #FFDAD6;
+  --color-background: #0E1418;
+  --color-on-background: #DDE3E9;
+  --color-surface: #0E1418;
+  --color-surface-container-lowest: #090F13;
+  --color-surface-container-low: #161C20;
+  --color-surface-container: #1A2025;
+  --color-surface-container-high: #252B2F;
+  --color-surface-container-highest: #2F363A;
+  --color-on-surface: #DDE3E9;
+  --color-on-surface-variant: #BBCABF;
+  --color-outline: #86948A;
+  --color-outline-variant: #3C4A42;
+  --color-inverse-surface: #DDE3E9;
+  --color-inverse-on-surface: #2B3136;
+
+  --font-display: "Readex Pro", sans-serif;
+  --font-headline: "Readex Pro", sans-serif;
+  --font-title: "Readex Pro", sans-serif;
+  --font-body: "Tajawal", sans-serif;
+  --font-label: "Tajawal", sans-serif;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+@layer base {
+  html {
+    background-color: #0E1418;
+    color: #DDE3E9;
+    font-family: "Tajawal", sans-serif;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    outline-color: #4EDEA3;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #4EDEA3;
+    outline-offset: 2px;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

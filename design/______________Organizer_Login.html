@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوري الحي الرمضاني — دخول المنظم</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="da77826cdbce8a3d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4EDEA3',
+        'on-primary': '#003824',
+        'primary-container': '#10B981',
+        'on-primary-container': '#002113',
+        'secondary': '#FFB95F',
+        'on-secondary': '#472A00',
+        'secondary-container': '#EE9800',
+        'on-secondary-container': '#2A1700',
+        'tertiary': '#FFB3AF',
+        'on-tertiary': '#650911',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0E1418',
+        'on-background': '#DDE3E9',
+        'surface': '#0E1418',
+        'surface-container-lowest': '#090F13',
+        'surface-container-low': '#161C20',
+        'surface-container': '#1A2025',
+        'surface-container-high': '#252B2F',
+        'surface-container-highest': '#2F363A',
+        'on-surface': '#DDE3E9',
+        'on-surface-variant': '#BBCABF',
+        'outline': '#86948A',
+        'outline-variant': '#3C4A42',
+        'inverse-surface': '#DDE3E9',
+        'inverse-on-surface': '#2B3136',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Readex Pro"', 'sans-serif'],
+        'headline': ['"Readex Pro"', 'sans-serif'],
+        'title': ['"Readex Pro"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@600;700&amp;family=Tajawal:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md md:max-w-lg mx-auto bg-surface flex flex-col justify-between px-page-margin py-6">
+
+    <!-- Top Bar -->
+    <header class="flex items-center justify-between gap-3">
+      <a href="../home/Home.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="العودة للتطبيق" class="w-11 h-11 rounded bg-surface-container text-on-surface border border-outline-variant inline-flex items-center justify-center transition-colors duration-state-change hover:bg-surface-container-high">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+      </a>
+
+      <button id="lang-toggle" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="min-h-[44px] px-3.5 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label inline-flex items-center justify-center gap-1.5 transition-colors duration-state-change hover:bg-surface-container-highest" aria-label="تبديل اللغة">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">translate</span>
+        <span id="lang-label" data-design-text-token="label-lg" class="text-label-lg">EN</span>
+      </button>
+    </header>
+
+    <!-- Login Card -->
+    <main class="my-auto py-8">
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-surface-container border border-outline-variant p-6 flex flex-col gap-6">
+        <div class="flex flex-col items-center text-center gap-3">
+          <div class="w-14 h-14 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">admin_panel_settings</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface" data-ar="دخول المنظم" data-en="Organizer Login">دخول المنظم</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty" data-ar="مخصص للجنة المنظمة لإدارة الفرق والنتائج فقط." data-en="For tournament organizers to manage teams and match results.">مخصص للجنة المنظمة لإدارة الفرق والنتائج فقط.</p>
+          </div>
+        </div>
+
+        <form action="../admin-hub/AdminHub.html" class="flex flex-col gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="org-phone" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface" data-ar="رقم الجوال أو اسم المنظم" data-en="Phone or Organizer Name">رقم الجوال أو اسم المنظم</label>
+            <input id="org-phone" type="text" value="أبو فهد — المنظم" class="min-h-[48px] w-full rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface focus:border-primary focus:ring-0" required>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="org-pin" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface" data-ar="الرمز السري" data-en="Access PIN">الرمز السري</label>
+            <div class="relative flex items-center">
+              <input id="org-pin" type="password" value="2026" class="min-h-[48px] w-full rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface tabular-nums focus:border-primary focus:ring-0" required>
+              <button id="toggle-pin" type="button" aria-label="إظهار الرمز السري" class="absolute end-2 w-10 h-10 rounded text-on-surface-variant hover:text-on-surface inline-flex items-center justify-center">
+                <span id="pin-eye" class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-[48px] w-full mt-2 px-5 py-3 rounded bg-surface-container-highest text-primary border border-primary font-label inline-flex items-center justify-center gap-2 hover:bg-surface-container-high">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg" class="text-label-lg" data-ar="دخول لوحة الإدارة" data-en="Sign In to Admin">دخول لوحة الإدارة</span>
+          </button>
+        </form>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center">
+      <a href="../home/Home.html" class="min-h-[44px] inline-flex items-center justify-center font-label text-label-lg text-on-surface-variant hover:text-primary" data-ar="العودة لصفحة الجماهير" data-en="Back to Fan App">العودة لصفحة الجماهير</a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const langToggle = document.getElementById('lang-toggle');
+      const langLabel = document.getElementById('lang-label');
+      let currentLang = 'ar';
+      langToggle.addEventListener('click', function () {
+        currentLang = currentLang === 'ar' ? 'en' : 'ar';
+        document.documentElement.lang = currentLang;
+        document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+        langLabel.textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+        document.querySelectorAll('[data-ar][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+
+      const togglePin = document.getElementById('toggle-pin');
+      const pinInput = document.getElementById('org-pin');
+      const pinEye = document.getElementById('pin-eye');
+      togglePin.addEventListener('click', function () {
+        const isPass = pinInput.type === 'password';
+        pinInput.type = isPass ? 'text' : 'password';
+        pinEye.textContent = isPass ? 'visibility_off' : 'visibility';
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Ramadan Neighborhood Cup",
+  "description": "Bilingual Arabic/English neighborhood Ramadan football tournament app with schedule, group standings, stats, knockout bracket, and organizer admin tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

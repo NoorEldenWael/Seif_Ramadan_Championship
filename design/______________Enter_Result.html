@@ -1,0 +1,301 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوري الحي الرمضاني — إدخال نتيجة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="da77826cdbce8a3d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4EDEA3',
+        'on-primary': '#003824',
+        'primary-container': '#10B981',
+        'on-primary-container': '#002113',
+        'secondary': '#FFB95F',
+        'on-secondary': '#472A00',
+        'secondary-container': '#EE9800',
+        'on-secondary-container': '#2A1700',
+        'tertiary': '#FFB3AF',
+        'on-tertiary': '#650911',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0E1418',
+        'on-background': '#DDE3E9',
+        'surface': '#0E1418',
+        'surface-container-lowest': '#090F13',
+        'surface-container-low': '#161C20',
+        'surface-container': '#1A2025',
+        'surface-container-high': '#252B2F',
+        'surface-container-highest': '#2F363A',
+        'on-surface': '#DDE3E9',
+        'on-surface-variant': '#BBCABF',
+        'outline': '#86948A',
+        'outline-variant': '#3C4A42',
+        'inverse-surface': '#DDE3E9',
+        'inverse-on-surface': '#2B3136',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Readex Pro"', 'sans-serif'],
+        'headline': ['"Readex Pro"', 'sans-serif'],
+        'title': ['"Readex Pro"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@600;700&amp;family=Tajawal:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md md:max-w-2xl mx-auto bg-surface flex flex-col pb-12">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-page-margin py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <a href="../admin-hub/AdminHub.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="رجوع للوحة المنظم" class="w-11 h-11 rounded bg-surface-container text-on-surface border border-outline-variant inline-flex items-center justify-center transition-colors duration-state-change hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight" data-ar="إدخال نتيجة المباراة" data-en="Enter Match Result">إدخال نتيجة المباراة</h1>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant" data-ar="خطوة بخطوة · تحديث فوري" data-en="Step-by-step · Instant update">خطوة بخطوة · تحديث فوري</p>
+        </div>
+      </div>
+
+      <button id="lang-toggle" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="min-h-[44px] px-3.5 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label inline-flex items-center justify-center gap-1.5 transition-colors duration-state-change hover:bg-surface-container-highest" aria-label="تبديل اللغة">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">translate</span>
+        <span id="lang-label" data-design-text-token="label-lg" class="text-label-lg">EN</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- Match Selector Dropdown -->
+      <div class="flex flex-col gap-1.5">
+        <label for="match-select" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface" data-ar="اختر المباراة المنتهية" data-en="Select Finished Match">اختر المباراة المنتهية</label>
+        <select id="match-select" class="min-h-[48px] w-full rounded bg-surface-container border border-outline-variant px-4 text-body-lg text-on-surface focus:border-primary focus:ring-0">
+          <option>الصقور vs الوفاق — 15 رمضان (10:00 م)</option>
+          <option>الأمل vs الوحدة — 16 رمضان (10:00 م)</option>
+        </select>
+      </div>
+
+      <!-- 6-Step Stepper Pills -->
+      <nav aria-label="خطوات إدخال النتيجة" class="grid grid-cols-3 md:grid-cols-6 gap-1.5">
+        <button type="button" data-step="1" class="step-pill min-h-[44px] px-2 rounded bg-surface-container-highest text-primary border border-primary font-label text-label-md" data-ar="1. النتيجة" data-en="1. Score">1. النتيجة</button>
+        <button type="button" data-step="2" class="step-pill min-h-[44px] px-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md" data-ar="2. الأهداف" data-en="2. Goals">2. الأهداف</button>
+        <button type="button" data-step="3" class="step-pill min-h-[44px] px-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md" data-ar="3. البطاقات" data-en="3. Cards">3. البطاقات</button>
+        <button type="button" data-step="4" class="step-pill min-h-[44px] px-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md" data-ar="4. الأفضل" data-en="4. MOTM">4. الأفضل</button>
+        <button type="button" data-step="5" class="step-pill min-h-[44px] px-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md" data-ar="5. الفيديو" data-en="5. Video">5. الفيديو</button>
+        <button type="button" data-step="6" class="step-pill min-h-[44px] px-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md" data-ar="6. الحفظ" data-en="6. Save">6. الحفظ</button>
+      </nav>
+
+      <!-- Step 1: Score -->
+      <section data-step-panel="1" class="step-panel rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-5">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="النتيجة النهائية" data-en="Final Score">النتيجة النهائية</h2>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="rounded bg-surface-container-low border border-outline-variant p-4 flex flex-col items-center gap-3">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="الصقور" data-en="Al-Suqoor">الصقور</span>
+            <div class="flex items-center gap-3">
+              <button type="button" onclick="adjScore(&#39;score-a&#39;, -1)" class="w-11 h-11 rounded bg-surface-container-high text-on-surface border border-outline-variant text-headline-md">-</button>
+              <span id="score-a" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface tabular-nums w-8 text-center">2</span>
+              <button type="button" onclick="adjScore(&#39;score-a&#39;, 1)" class="w-11 h-11 rounded bg-surface-container-high text-primary border border-primary text-headline-md">+</button>
+            </div>
+          </div>
+
+          <div class="rounded bg-surface-container-low border border-outline-variant p-4 flex flex-col items-center gap-3">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface" data-ar="الوفاق" data-en="Al-Wifaq">الوفاق</span>
+            <div class="flex items-center gap-3">
+              <button type="button" onclick="adjScore(&#39;score-b&#39;, -1)" class="w-11 h-11 rounded bg-surface-container-high text-on-surface border border-outline-variant text-headline-md">-</button>
+              <span id="score-b" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface tabular-nums w-8 text-center">1</span>
+              <button type="button" onclick="adjScore(&#39;score-b&#39;, 1)" class="w-11 h-11 rounded bg-surface-container-high text-primary border border-primary text-headline-md">+</button>
+            </div>
+          </div>
+        </div>
+        <button type="button" onclick="goStep(2)" class="min-h-[48px] w-full rounded bg-surface-container-highest text-primary border border-primary font-label text-label-lg" data-ar="التالي: الأهداف" data-en="Next: Goals">التالي: الأهداف</button>
+      </section>
+
+      <!-- Step 2: Goals (Pick scorer from team player list) -->
+      <section data-step-panel="2" class="step-panel hidden rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="مسجلو الأهداف" data-en="Goal Scorers">مسجلو الأهداف</h2>
+        <div class="flex flex-col gap-3">
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface">
+            <option>الصقور — ناصر الشهري</option>
+            <option>الصقور — سلطان الحربي</option>
+            <option>الوفاق — فهد العنزي</option>
+          </select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface">
+            <option>الصقور — سلطان الحربي</option>
+            <option>الصقور — ناصر الشهري</option>
+            <option>الوفاق — فهد العنزي</option>
+          </select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface">
+            <option>الوفاق — فهد العنزي</option>
+            <option>الصقور — ناصر الشهري</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <button type="button" onclick="goStep(1)" class="min-h-[48px] rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg" data-ar="السابق" data-en="Back">السابق</button>
+          <button type="button" onclick="goStep(3)" class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="التالي: البطاقات" data-en="Next: Cards">التالي: البطاقات</button>
+        </div>
+      </section>
+
+      <!-- Step 3: Cards -->
+      <section data-step-panel="3" class="step-panel hidden rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="البطاقات الملونة" data-en="Yellow &amp; Red Cards">البطاقات الملونة</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface">
+            <option>لا يوجد بطاقات / None</option>
+            <option>ناصر الشهري (الصقور)</option>
+            <option>فهد العنزي (الوفاق)</option>
+          </select>
+          <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface">
+            <option>بطاقة صفراء / Yellow</option>
+            <option>بطاقة حمراء / Red</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <button type="button" onclick="goStep(2)" class="min-h-[48px] rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg" data-ar="السابق" data-en="Back">السابق</button>
+          <button type="button" onclick="goStep(4)" class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="التالي: رجل المباراة" data-en="Next: MOTM">التالي: رجل المباراة</button>
+        </div>
+      </section>
+
+      <!-- Step 4: Man of the Match -->
+      <section data-step-panel="4" class="step-panel hidden rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="رجل المباراة" data-en="Man of the Match">رجل المباراة</h2>
+        <select class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface">
+          <option>ناصر الشهري (الصقور)</option>
+          <option>سلطان الحربي (الصقور)</option>
+          <option>فهد العنزي (الوفاق)</option>
+        </select>
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <button type="button" onclick="goStep(3)" class="min-h-[48px] rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg" data-ar="السابق" data-en="Back">السابق</button>
+          <button type="button" onclick="goStep(5)" class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="التالي: الفيديو" data-en="Next: Video">التالي: الفيديو</button>
+        </div>
+      </section>
+
+      <!-- Step 5: Video -->
+      <section data-step-panel="5" class="step-panel hidden rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="رابط ملخص الأهداف" data-en="Goals YouTube Link">رابط ملخص الأهداف</h2>
+        <input type="url" value="https://youtube.com/watch?v=ramadan-cup" placeholder="https://youtube.com/..." class="min-h-[48px] rounded bg-surface-container-low border border-outline-variant px-4 text-body-lg text-on-surface focus:border-primary focus:ring-0">
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <button type="button" onclick="goStep(4)" class="min-h-[48px] rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg" data-ar="السابق" data-en="Back">السابق</button>
+          <button type="button" onclick="goStep(6)" class="min-h-[48px] rounded bg-primary text-on-primary font-label text-label-lg" data-ar="التالي: الحفظ" data-en="Next: Save">التالي: الحفظ</button>
+        </div>
+      </section>
+
+      <!-- Step 6: Save & Notify Fans -->
+      <section data-step-panel="6" class="step-panel hidden rounded-md bg-surface-container border border-outline-variant p-5 flex flex-col gap-4">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface" data-ar="مراجعة وحفظ النتيجة" data-en="Review &amp; Save">مراجعة وحفظ النتيجة</h2>
+        <div class="rounded bg-surface-container-low border border-outline-variant p-4 flex flex-col gap-2">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary" data-ar="الصقور 2 - 1 الوفاق" data-en="Al-Suqoor 2 - 1 Al-Wifaq">الصقور 2 - 1 الوفاق</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant" data-ar="سيصل إشعار واحد للجماهير: انتهت المباراة: الصقور 2 - 1 الوفاق" data-en="Fans will receive: Match finished: Al-Suqoor 2 - 1 Al-Wifaq">سيصل إشعار واحد للجماهير: انتهت المباراة: الصقور 2 - 1 الوفاق</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <button type="button" onclick="goStep(5)" class="min-h-[48px] rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg" data-ar="السابق" data-en="Back">السابق</button>
+          <a href="../admin-hub/AdminHub.html" class="min-h-[48px] px-4 rounded bg-primary text-on-primary font-label text-label-lg inline-flex items-center justify-center gap-2 text-center" data-ar="حفظ وإرسال إشعار" data-en="Save &amp; Notify Fans">حفظ وإرسال إشعار</a>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    function adjScore(id, delta) {
+      const el = document.getElementById(id);
+      const val = Math.max(0, parseInt(el.textContent, 10) + delta);
+      el.textContent = String(val);
+    }
+
+    function goStep(step) {
+      document.querySelectorAll('.step-panel').forEach(function (panel) {
+        panel.classList.toggle('hidden', panel.getAttribute('data-step-panel') !== String(step));
+      });
+      document.querySelectorAll('.step-pill').forEach(function (pill) {
+        const active = pill.getAttribute('data-step') === String(step);
+        pill.classList.toggle('bg-surface-container-highest', active);
+        pill.classList.toggle('text-primary', active);
+        pill.classList.toggle('border-primary', active);
+        pill.classList.toggle('bg-surface-container-low', !active);
+        pill.classList.toggle('text-on-surface-variant', !active);
+        pill.classList.toggle('border-outline-variant', !active);
+      });
+    }
+
+    (function () {
+      document.querySelectorAll('.step-pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          goStep(pill.getAttribute('data-step'));
+        });
+      });
+
+      const langToggle = document.getElementById('lang-toggle');
+      const langLabel = document.getElementById('lang-label');
+      let currentLang = 'ar';
+      langToggle.addEventListener('click', function () {
+        currentLang = currentLang === 'ar' ? 'en' : 'ar';
+        document.documentElement.lang = currentLang;
+        document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+        langLabel.textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+        document.querySelectorAll('[data-ar][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
